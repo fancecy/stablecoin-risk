@@ -2,18 +2,18 @@
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 section='''    <section id="final-experiments" class="sources final-extension" aria-labelledby="final-heading">
-      <header class="section-head"><h2 id="final-heading">Final experiments</h2><div><p>SVB–USDC post-depeg stress testing: parameter evidence, robustness, common budgets and post-event reserve rebalancing. The midterm experiment above is preserved for comparison.</p><p><a href="final/report.html">Read the final results</a> · <a href="final/evidence/parameter_register.csv" download>Download parameter evidence</a> · <a href="final/index.html">Open experiments in a full page</a></p></div></header>
+      <header class="section-head"><h2 id="final-heading">Stress Testing and Intervention Analysis</h2><div><p>SVB–USDC post-depeg stress testing: parameter evidence, robustness, common budgets and post-event reserve rebalancing. The midterm experiment above is preserved for comparison.</p><p><a href="final/report.html">Read the analysis results</a> · <a href="final/evidence/parameter_register.csv" download>Download parameter evidence</a> · <a href="final/index.html">Open experiments in a full page</a></p></div></header>
       <p class="note">The final default adds one-day asset-sale settlement and a shared capacity budget. Its values are not directly interchangeable with the original midterm default. Historical-reference results remain conditional, not an exact replay.</p>
-      <iframe id="final-frame" src="final/index.html?embed=1" title="Final post-depeg stress experiments" loading="lazy" style="width:100%;height:1100px;border:0;display:block"></iframe>
+      <iframe id="final-frame" src="final/index.html?embed=1" title="Post-depeg stress testing and intervention analysis" loading="lazy" style="width:100%;height:1100px;border:0;display:block"></iframe>
     </section>
 
 '''
 for p in [ROOT.parent/'demo/index.html',ROOT.parent/'midterm/midterm_web/index.html']:
- s=p.read_text().replace('href="final/index.html">Final experiments','href="#final-experiments">Final experiments')
+ s=p.read_text().replace('href="final/index.html">Stress Testing and Intervention Analysis','href="#final-experiments">Stress Testing and Intervention Analysis')
  if 'id="final-experiments"' not in s:s=s.replace('    <section id="data-sources"',section+'    <section id="data-sources"')
  if 'final-embed.js' not in s:s=s.replace('<script defer src="app.js"></script>','<script defer src="app.js"></script>\n  <script defer src="final-embed.js"></script>')
- source_note='<p class="note">Final-stage evidence: <a href="final/evidence/parameter_register.csv">parameter-by-parameter register</a> · <a href="#final-experiments">historical reference and assumption-based stress tests</a>. The register adds restricted-cash and reopening evidence, and marks unverified request timing and financing terms.</p>'
- if 'Final-stage evidence:' not in s:s=s.replace('      <ol class="source-list">','      '+source_note+'\n      <ol class="source-list">')
+ source_note='<p class="note">Parameter evidence: <a href="final/evidence/parameter_register.csv">parameter-by-parameter register</a> · <a href="#final-experiments">historical reference and assumption-based stress tests</a>. The register adds restricted-cash and reopening evidence, and marks unverified request timing and financing terms.</p>'
+ if 'Parameter evidence:' not in s:s=s.replace('      <ol class="source-list">','      '+source_note+'\n      <ol class="source-list">')
  p.write_text(s)
 js="""'use strict';
 window.addEventListener('message', event => {
