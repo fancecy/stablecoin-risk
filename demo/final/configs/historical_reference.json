@@ -1,0 +1,37 @@
+{
+  "kind": "evidence_informed_historical_reference",
+  "name": "SVB\u2013USDC partial reference, not historical replay",
+  "day_1": "2023-03-11",
+  "config": {
+    "redemption": 0.08961234650913419,
+    "freeze_fraction": 0.3061482765342695,
+    "freeze_days": 2,
+    "sale_cap": 0.01,
+    "activation": 1,
+    "budget": 0.05,
+    "haircut": 0.01,
+    "rate": 0.08,
+    "fee_rate": 0.005,
+    "opportunity_spread": 0.04,
+    "collateral": 1.1,
+    "settlement_days": 1,
+    "rebalance_start": 1,
+    "rebalance_end": 5,
+    "payment_open_day": 3,
+    "sale_open_day": 3,
+    "horizon": 30,
+    "profile": "weekend_requests"
+  },
+  "arrival_bounds": [
+    "weekend_requests",
+    "business_requests"
+  ],
+  "explicit_assumptions": [
+    "February reserve snapshot combined with March restricted amount",
+    "3.8bn processed gross flow anchors a synthetic request total, not observed requests",
+    "Minting inflows excluded",
+    "Daily cash arrival, operational gate and settlement timing are approximations",
+    "All strategy and credit settings remain hypothetical",
+    "This reference retains deposit access restored by public intervention; no_intervention means no additional modelled issuer measure, not no historical government action"
+  ]
+}

@@ -11,6 +11,7 @@
   <link rel="stylesheet" href="style.css">
   <script defer src="data.js"></script>
   <script defer src="app.js"></script>
+  <script defer src="final-embed.js"></script>
 </head>
 <body>
   <a class="skip" href="#simulation">Skip to the stress test</a>
@@ -19,6 +20,7 @@
     <a class="brand" href="index.html"><span class="brand-peg" aria-hidden="true">$1.00</span>Stablecoin risk research</a>
     <div class="topbar-links">
       <span class="course">FTEC5510 midterm prototype</span>
+      <a href="#final-experiments">Final experiments</a>
       <a href="#data-sources">Data sources</a>
       <a href="report-en.html">Research report</a>
     </div>
@@ -217,6 +219,12 @@
       </div>
     </section>
 
+    <section id="final-experiments" class="sources final-extension" aria-labelledby="final-heading">
+      <header class="section-head"><h2 id="final-heading">Final experiments</h2><div><p>SVB–USDC post-depeg stress testing: parameter evidence, robustness, common budgets and post-event reserve rebalancing. The midterm experiment above is preserved for comparison.</p><p><a href="final/report.html">Read the final results</a> · <a href="final/evidence/parameter_register.csv" download>Download parameter evidence</a> · <a href="final/index.html">Open experiments in a full page</a></p></div></header>
+      <p class="note">The final default adds one-day asset-sale settlement and a shared capacity budget. Its values are not directly interchangeable with the original midterm default. Historical-reference results remain conditional, not an exact replay.</p>
+      <iframe id="final-frame" src="final/index.html?embed=1" title="Final post-depeg stress experiments" loading="lazy" style="width:100%;height:1100px;border:0;display:block"></iframe>
+    </section>
+
     <section id="data-sources" class="sources" aria-labelledby="sources-heading">
       <header class="section-head">
         <h2 id="sources-heading">Data sources and provenance</h2>
@@ -226,6 +234,7 @@
         </div>
       </header>
 
+      <p class="note">Final-stage evidence: <a href="final/evidence/parameter_register.csv">parameter-by-parameter register</a> · <a href="#final-experiments">historical reference and assumption-based stress tests</a>. The register adds restricted-cash and reopening evidence, and marks unverified request timing and financing terms.</p>
       <ol class="source-list">
         <li class="source">
           <div class="source-meta">

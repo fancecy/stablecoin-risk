@@ -1,0 +1,44 @@
+configurations 0
+configurations 600
+configurations 1200
+configurations 1800
+configurations 2400
+configurations 3000
+{
+  "model": "final/model.py",
+  "scope": "Post-depeg payment capacity; no price model or prediction",
+  "robustness_configurations": 3456,
+  "robustness_runs": 17280,
+  "demo_configurations": 432,
+  "strategies": [
+    "no_intervention",
+    "cash_buffer",
+    "credit_line",
+    "combined",
+    "reserve_rebalancing"
+  ],
+  "reference_runs": 10,
+  "cost_candidate_runs": 105,
+  "mechanism_runs": 45,
+  "policy_sensitivity_runs": 180,
+  "ledger_rows_checked": 528600,
+  "max_accounting_error_usd": 6.836652755737305e-05,
+  "python": "3.13.5",
+  "hashes": {
+    "model.py": "cb7081f8f2a8de7ddf92479cd3772a5ae0ddb4e79b27e3ed04ce6f954b618d19",
+    "scripts/run_experiments.py": "42fe29b111843f7fd95aaec21a00d2918d0f7d2877d724cb42cbea4067a340cd",
+    "configs/balance.json": "000bbc578a3568258a1391959953228c0ada7dbee31508aa9e75d54c6a4f5a79",
+    "configs/historical_reference.json": "6b789f92c51b292de1b3b585c1d560402b7aecba3482e3a8d8ed9b5e8576d113",
+    "configs/hypothetical_stress.json": "40517ccf801336bb5deb36ba16338958dcc6da191b3b8b258ab052f522841480",
+    "evidence/parameter_register.json": "0a9501f3d99be58d9fb48ddad3124763e524c87296733c0e70769a5f1bbe54d7"
+  },
+  "limits": [
+    "Equal capacity is not equal cost; cost-feasible optima are grid- and scenario-specific.",
+    "Cash buffer is prepositioned; rebalancing is post-event.",
+    "Negative-equity paths are diagnostic accounting projections; excluded from valid rankings.",
+    "No loan repayment or default resolution; debt remains payable.",
+    "Asset access and funding terms are assumed, not verified historical rights.",
+    "Request flows are exogenous; no minting, confidence feedback or price process.",
+    "Historical reference is incomplete and uses a cross-date balance mapping."
+  ]
+}

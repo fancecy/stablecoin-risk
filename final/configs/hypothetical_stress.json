@@ -1,0 +1,67 @@
+{
+  "kind": "hypothetical_stress",
+  "description": "Equal liquidity-capacity budget; all shocks and funding terms assumed",
+  "default": {
+    "redemption": 0.2,
+    "freeze_fraction": 0.6,
+    "freeze_days": 10,
+    "sale_cap": 0.01,
+    "activation": 1,
+    "budget": 0.05,
+    "haircut": 0.01,
+    "rate": 0.08,
+    "fee_rate": 0.005,
+    "opportunity_spread": 0.04,
+    "collateral": 1.1,
+    "settlement_days": 1,
+    "rebalance_start": 1,
+    "rebalance_end": 5,
+    "payment_open_day": 1,
+    "sale_open_day": 1,
+    "horizon": 30,
+    "profile": "front_loaded"
+  },
+  "axes": {
+    "redemption": [
+      0.1,
+      0.2,
+      0.4
+    ],
+    "freeze_fraction": [
+      0,
+      0.3,
+      0.6,
+      0.9
+    ],
+    "freeze_days": [
+      3,
+      10,
+      30
+    ],
+    "sale_cap": [
+      0.001,
+      0.01
+    ],
+    "activation": [
+      1,
+      5
+    ],
+    "budget": [
+      0.02,
+      0.05,
+      0.1
+    ],
+    "haircut": [
+      0.005,
+      0.01
+    ],
+    "rate": [
+      0.04,
+      0.08
+    ],
+    "profile": [
+      "front_loaded",
+      "uniform"
+    ]
+  }
+}

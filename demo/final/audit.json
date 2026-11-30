@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "max_accounting_error_usd": 6.836652755737305e-05,
+  "ledger_rows_checked": 528600,
+  "invariants": [
+    "asset-liability identity",
+    "settlement receivable conservation",
+    "nonnegative balances",
+    "collateral coverage",
+    "shared daily sale cap",
+    "common capacity allocation"
+  ]
+}

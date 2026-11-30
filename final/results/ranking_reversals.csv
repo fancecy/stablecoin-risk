@@ -1,0 +1,11 @@
+﻿strategy_a,strategy_b,eligible_scenarios,a_better,b_better,ties,ranking_reversal
+no_intervention,cash_buffer,3144,0,1896,1248,False
+no_intervention,credit_line,3098,144,1706,1248,True
+no_intervention,combined,3124,0,1876,1248,False
+no_intervention,reserve_rebalancing,3144,0,984,2160,False
+cash_buffer,credit_line,3200,1710,18,1472,True
+cash_buffer,combined,3276,1670,78,1528,True
+cash_buffer,reserve_rebalancing,3144,1880,0,1264,False
+credit_line,combined,3200,27,1701,1472,True
+credit_line,reserve_rebalancing,3098,1690,152,1256,True
+combined,reserve_rebalancing,3124,1860,0,1264,False
