@@ -1,0 +1,33 @@
+{
+  "version": 2,
+  "parameter_sets": 378,
+  "retained_usdc": 189,
+  "additional_payment_runs": 3780,
+  "release_sensitivity_runs": 4536,
+  "additional_daily_rows": 6804,
+  "tether_48h_all": 6,
+  "tether_48h_some_only": 12,
+  "tether_48h_none": 171,
+  "weekly_and_48h_all": 6,
+  "daily_floor_all": 189,
+  "release_retained": {
+    "3": 189,
+    "4": 189,
+    "6": 189
+  },
+  "reported_circle_cash": 9700000000.0,
+  "reported_restricted_cash": 3300000000.0,
+  "derived_unrestricted_cash": 6400000000.0,
+  "processed_circle_cohort": 3800000000.0,
+  "cash_headroom": 2600000000.0,
+  "min_48h_rate_lower_bound": 0.0425851933882257,
+  "max_accounting_error": 3.62396240234375e-05,
+  "interpretation": "Additional retrospective issuer-reported constraint; no independent payment audit or intervention validation.",
+  "hashes": {
+    "model.py": "b150141ad31f45428929fc5d8f4ffac5bcdfac78157dc3d43d829bcdb731d73d",
+    "supplement.py": "abde3cf785fad48c661134db9cc831ef67c8212ddd71cc86cc66a8fd03cb18f9",
+    "events.json": "038c45203b4a400c60cc4032ece915bdf4843c3a4300a1c1d73b1093000c1575",
+    "protocol.json": "e5ff3e4175826589cc3b09ab9473a89fe799e56a2579643c413941c1fde12fe5",
+    "manifest.json": "a7fe40425a554287646961a9502e6b2723b58041178214c0b89c5f7ba0f56999"
+  }
+}

@@ -1,0 +1,7 @@
+event,field,value,unit,source_id,status,use,url
+USDT_May_2022,completed_redemptions_48h,7000000000.0,USD,tether_48h,retrospective_issuer_claim,Separate 2-day complete-payment check; no summation with weekly flow,https://tether.io/news/more-outdated-allegations-from-the-wsj/
+USDT_May_2022,completed_redemptions_24h_floor,300000000.0,USD,tether_may12,contemporaneous_issuer_lower_bound,Conservative complete-payment check,https://tether.io/news/tether-continues-to-honour-all-redemptions-from-verified-customers-during-market-volatility-on-track-to-process-2bn-today/
+USDT_May_2022,redemptions_being_processed,2000000000.0,USD,tether_may12,in_progress_not_completed,Excluded from completed-payment constraints,https://tether.io/news/tether-continues-to-honour-all-redemptions-from-verified-customers-during-market-volatility-on-track-to-process-2bn-today/
+USDC_SVB_2023,reported_cash,9700000000.0,USD,circle_march_mix,rounded_issuer_report,Cash-coverage diagnostic only,https://www.circle.com/pressroom/3-3-billion-of-usdc-reserve-risk-removed-dollar-de-peg-closes
+USDC_SVB_2023,restricted_cash,3300000000.0,USD,circle_march_mix,issuer_report,Cash-coverage diagnostic,https://www.circle.com/pressroom/3-3-billion-of-usdc-reserve-risk-removed-dollar-de-peg-closes
+USDC_SVB_2023,depositor_access_date,2023-03-13,date,fed_release,regulatory_access_announcement,Base release day; not Circle-specific transfer timestamp,https://www.federalreserve.gov/newsevents/pressreleases/monetary20230312b.htm

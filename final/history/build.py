@@ -20,6 +20,7 @@ section=f'''<section id="historical-validation"><h2>Historical calibration and c
 <p><a href="history/results/parameter_transfer.csv">Parameter transfer results</a> · <a href="history/results/historical_runs.csv">All {m['simulation_runs']:,} runs</a> · <a href="history/results/daily_ledgers.csv">Daily ledgers</a> · <a href="history/protocol.json">Protocol and assumptions</a> · <a href="history/summary.json">Audit summary</a></p>
 <h3>Traceable evidence</h3><p><a href="https://tether.io/news/stress-tests-resiliency-and-bank-runs/">Tether redemption statement</a> · <a href="history/evidence/tether_reserves.pdf">Archived March 2022 reserve report</a> · <a href="https://www.federalreserve.gov/econres/notes/feds-notes/in-the-shadow-of-bank-run-lessons-from-the-silicon-valley-bank-failure-and-its-impact-on-stablecoins-20251217.html">Federal Reserve USDC retrospective</a> · <a href="history/evidence/manifest.json">Retrieval dates and hashes</a> · <a href="history/evidence/input_mapping.csv">Field-level source mapping</a></p>
 <p>The Tether report is signed May 18, while its linking news page displays May 13. This inconsistency is recorded; no claim of pre-event public availability is made. The USD 10bn endpoint is an issuer statement, not an independently audited payment ledger.</p></section>'''
+section=section.replace('</section>', (R/'supplement_section.html').read_text()+'</section>')
 (R/'section.html').write_text(section)
 p=R.parent/'web/index.html';s=p.read_text();start=s.find('<section id="historical-validation">')
 if start>=0:s=s[:start]+s[s.index('</section>',start)+10:]
@@ -42,5 +43,6 @@ USDT外部案例：Tether于2022年5月31日称一周内完成100亿美元赎回
 
 复现：在项目根目录运行 python final/history/run.py，再运行 python final/history/build.py；需要pandas和matplotlib。
 '''
+zh+='\n\n'+(R/'EVIDENCE_UPDATE_ZH.txt').read_text()
 (R/'RESULTS_ZH.txt').write_text(zh)
 print('Historical section and Chinese explanation built')

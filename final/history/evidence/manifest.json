@@ -34,5 +34,60 @@
     "status": "retrieved",
     "sha256": "71e3bd5df8ad42f00a82cfd127d1d3f21e7e8028d79b459842a1460a976a6943",
     "file": "fed_usdc.html"
+  },
+  {
+    "source_id": "tether_may12",
+    "url": "https://tether.io/news/tether-continues-to-honour-all-redemptions-from-verified-customers-during-market-volatility-on-track-to-process-2bn-today/",
+    "displayed_date": "2022-05-12",
+    "retrieved_utc": "2026-12-01T03:12:22.634662+00:00",
+    "status": "content_verified",
+    "effective_url": "https://tether.io/news/tether-continues-to-honour-all-redemptions-from-verified-customers-during-market-volatility-on-track-to-process-2bn-today/",
+    "verification_note": "Contemporaneous issuer statement: over USD300m honoured in preceding 24h. Over USD2bn being processed is not a completed-payment endpoint.",
+    "file": "tether_may12.html",
+    "sha256": "2a2f46bf327983209d231ea48ad2309aa8e8b8675dfe4f7453ef392006bbfdeb"
+  },
+  {
+    "source_id": "tether_48h",
+    "url": "https://tether.io/news/more-outdated-allegations-from-the-wsj/",
+    "displayed_date": "2023-03-10 retrospective on Terra/Luna",
+    "retrieved_utc": "2026-12-01T03:12:23.881741+00:00",
+    "status": "content_verified",
+    "effective_url": "https://tether.io/news/more-outdated-allegations-from-the-wsj/",
+    "verification_note": "Issuer reports USD7bn redeemed within 48h during Terra/Luna. Exact start/end timestamps and cash-payment records unavailable; not added to the USD10bn weekly cohort.",
+    "file": "tether_48h.html",
+    "sha256": "9c965d4988942b13d3a94500660b922cc2b798129bf7dcd935768cfa294d98bc"
+  },
+  {
+    "source_id": "circle_march_mix",
+    "url": "https://www.circle.com/pressroom/3-3-billion-of-usdc-reserve-risk-removed-dollar-de-peg-closes",
+    "displayed_date": "Header 2023-03-13; dateline 2023-03-12; reserve detail attributed to March 11",
+    "retrieved_utc": "2026-12-01T03:12:25.656835+00:00",
+    "status": "content_verified",
+    "effective_url": "https://www.circle.com/pressroom/3-3-billion-of-usdc-reserve-risk-removed-dollar-de-peg-closes",
+    "verification_note": "Rounded cash USD9.7bn, Treasury bills USD32.4bn, restricted SVB USD3.3bn; anticipated access March13. Not an audited event-day balance or bank settlement confirmation.",
+    "file": "circle_march_mix.html",
+    "sha256": "eeaecb59d3fab71640bb5e2f3e5aa5a5c59999d569672a019aa5d593fc9e4f91"
+  },
+  {
+    "source_id": "fed_release",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20230312b.htm",
+    "displayed_date": "2023-03-12",
+    "retrieved_utc": "2026-12-01T03:12:27.037976+00:00",
+    "status": "content_verified",
+    "effective_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20230312b.htm",
+    "verification_note": "Regulator confirms depositor access from March13; does not establish Circle-specific transfer timestamp or financing eligibility.",
+    "file": "fed_release.html",
+    "sha256": "fbae9bb38d180aee64d8e7cd84b4ef5fafb7099c29d002386b01a063c8d1dad6"
+  },
+  {
+    "source_id": "circle_ops_redirect",
+    "url": "https://www.circle.com/blog/march-15-update-on-usdc-operations",
+    "displayed_date": "Historical title March15, search index header March16",
+    "retrieved_utc": "2026-12-01T03:12:29.276436+00:00",
+    "status": "redirect_or_content_mismatch",
+    "effective_url": "https://www.circle.com/usdc",
+    "verification_note": "Original page redirects; excluded as a newly verified primary source. Existing Federal Reserve retrospective remains source for processed totals.",
+    "file": "circle_ops_redirect.html",
+    "sha256": "d89f1331bcc4a4c58efc8cd6f5aa9aa99474792e4827bfa99fe3e890a26ee985"
   }
 ]

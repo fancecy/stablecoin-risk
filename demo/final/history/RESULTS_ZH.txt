@@ -15,3 +15,38 @@ USDT外部案例：Tether于2022年5月31日称一周内完成100亿美元赎回
 仍缺：事件日完整储备、真实请求与支付日志、基金赎回权限和已执行融资合同。停止规则不是法律清算。Tether报告签名5月18日，但链接新闻显示5月13日，已记录日期矛盾，不据此声称事前可得。
 
 复现：在项目根目录运行 python final/history/run.py，再运行 python final/history/build.py；需要pandas和matplotlib。
+
+
+公开历史证据更新与补充检验（2026-12-01）
+
+一、本次核验
+1. Tether 2022-05-12官方公告：此前24小时已完成超过3亿美元赎回；当天超过20亿美元正在处理。只把3亿美元作为保守已完成下限，不把正在处理金额当作已经兑付。
+来源：https://tether.io/news/tether-continues-to-honour-all-redemptions-from-verified-customers-during-market-volatility-on-track-to-process-2bn-today/
+2. Tether 2023-03-10官方回顾：Terra/Luna冲击期间48小时完成70亿美元赎回。是发行方回溯自述，未获得独立银行流水和精确起止时刻。与此前一周100亿美元可能重叠，不相加，不算新的独立事件。
+来源：https://tether.io/news/more-outdated-allegations-from-the-wsj/
+3. Circle公告正文3月12日、网页标题日期3月13日，转述3月11日储备构成：现金约97亿美元，短期国债324亿美元，SVB受限资金33亿美元。相应受限比例为现金的34.02%，不是60%。
+来源：https://www.circle.com/pressroom/3-3-billion-of-usdc-reserve-risk-removed-dollar-de-peg-closes
+4. 监管机构3月12日公告确认3月13日起存款可访问；不能据此推定Circle特定转账到账时间。
+来源：https://www.federalreserve.gov/newsevents/pressreleases/monetary20230312b.htm
+5. Circle原3月15日运营更新链接现在跳转产品页，已记录核验失败；38亿美元赎回、8亿美元铸币仍依据已存档的美联储回顾，不把搜索缓存当作新取得的原始文件。
+
+二、接入方式与结果
+原378组参数网格保持不变，USDC保留189组。原一周检验中：9组在所有假设下兼容、54组部分兼容、126组均不兼容。
+新增48小时独立窗口检验，采用两天均可支付的假设，以及8种请求时序、现金与基金可用性组合。终点要求该70亿美元批次全部完成。189组中：6组所有假设兼容，12组部分兼容，171组均不兼容。同时通过一周与48小时全部假设的剩6组。数字是模型筛选数量，不是成功概率，也不能证明发行方真实采取了这些参数。
+48小时兑付70亿美元，按映射的821.8819亿美元token负债计，平均每天至少需要约4.26%的处理能力；原网格中最低可能满足这一必要条件的档位为5%。这是条件性算术下限，不是估计出的真实处理能力；结算延迟、可用资产和变现损失还会进一步限制兑付。
+当天3亿美元下限较弱，全部189组通过，没有新增筛选力。
+
+Circle解冻敏感性：在原2月资产负债表下，假设第3天、第4天或第6天（超过窗口）解冻，均保留189组。这并不证明解冻无关紧要，只说明当前请求批次和现金假设无法识别解冻时间。3月公告中现金97亿减受限33亿，剩64亿美元，超过所测试38亿美元批次26亿美元；该计算假设其他现金可用且无其他兑付义务，不能当作真实历史支付路径。
+
+本次新增支付检验3780次、解冻敏感性4536次；原7560次历史检验重新运行。补充支付账本6804行，最大会计恒等式误差0.00003624美元。
+
+三、更新结论
+更短的支付期限明显缩小可行参数集合。压力测试需要同时考察资金规模、可用时间、处理能力和结算限制；仅看总储备或一周末能否付清，会忽略短期拥堵。USDC案例没有足够识别力来确定变现速度和实际解冻日；Tether更紧的总量期限提供额外约束，但尚未验证干预措施历史排名。
+此前同预算措施比较及偿债仿真没有因这些证据自动变成真实历史因果结论，不能宣布组合措施或融资普遍最优。未新增风险预测或价格回锚模型。
+
+四、仍缺证据
+真实赎回请求日志与银行支付日志；完整事件日余额及同时期其他义务；Tether铸币流入和商业票据到期现金流；已执行融资合同、实际借款及基金事件时点赎回和抵押权限；Circle实际到账时间与Tether48小时精确起止。
+公开总量能够继续强化条件检验，但不能代替上述内部记录。未找到不等于不存在。
+
+复现顺序：final/history/run.py → final/history/supplement.py → final/history/build_supplement.py → final/history/build.py → final/scripts/build_report.py → final/scripts/package_demo.py。
+证据清单：final/history/evidence/manifest.json；字段映射：supplement_mapping.csv；结果：final/history/results/supplement_*.csv；图：final/history/figures/evidence_update.png。

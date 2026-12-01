@@ -1,0 +1,226 @@
+{
+  "version": 2,
+  "unchanged_grid": {
+    "payment_capacity_fraction": [
+      0.005,
+      0.01,
+      0.02,
+      0.03,
+      0.05,
+      0.1
+    ],
+    "sale_capacity_fraction": [
+      0,
+      0.001,
+      0.005,
+      0.01,
+      0.025,
+      0.05,
+      0.1
+    ],
+    "settlement_days": [
+      0,
+      1,
+      2
+    ],
+    "haircut": [
+      0,
+      0.005,
+      0.01
+    ]
+  },
+  "events": [
+    {
+      "id": "USDT_48h_supplement",
+      "cash": 4100485805,
+      "treasury": 39199221428,
+      "mmf": 6798150552,
+      "total_assets": 82424821101,
+      "total_liabilities": 82262430079,
+      "token_liabilities": 82188190813,
+      "restricted_cash": 0,
+      "release_day": 99,
+      "horizon": 2,
+      "requests_total": 7000000000.0,
+      "mint_total": 0,
+      "mint_weights": [
+        0,
+        0
+      ],
+      "snapshot": "2022-03-31",
+      "observation": "USD7bn within48h, retrospective issuer statement March10 2023",
+      "request_status": "Issuer-reported cohort; no exact daily dates or independent cash-settlement log",
+      "balance_scope": "Group reserve proxy; aggregate digital-token liabilities include non-USDT tokens. No exact event-day or pure-USDT balance inferred."
+    },
+    {
+      "id": "USDT_24h_floor",
+      "cash": 4100485805,
+      "treasury": 39199221428,
+      "mmf": 6798150552,
+      "total_assets": 82424821101,
+      "total_liabilities": 82262430079,
+      "token_liabilities": 82188190813,
+      "restricted_cash": 0,
+      "release_day": 99,
+      "horizon": 1,
+      "requests_total": 300000000.0,
+      "mint_total": 0,
+      "mint_weights": [
+        0
+      ],
+      "snapshot": "2022-03-31",
+      "observation": "Over USD300m in preceding24h on May12: conservative USD300m floor, not exact total",
+      "request_status": "Issuer-reported cohort; no exact daily dates or independent cash-settlement log",
+      "balance_scope": "Group reserve proxy; aggregate digital-token liabilities include non-USDT tokens. No exact event-day or pure-USDT balance inferred."
+    }
+  ],
+  "variants_48h": [
+    {
+      "label": "upfront_cash0.5_mmf0",
+      "arrivals": [
+        1,
+        0
+      ],
+      "mint_include": 0,
+      "cash_access": 0.5,
+      "mmf_access": 0,
+      "open_days": [
+        1,
+        2
+      ]
+    },
+    {
+      "label": "upfront_cash0.5_mmf1",
+      "arrivals": [
+        1,
+        0
+      ],
+      "mint_include": 0,
+      "cash_access": 0.5,
+      "mmf_access": 1,
+      "open_days": [
+        1,
+        2
+      ]
+    },
+    {
+      "label": "upfront_cash1_mmf0",
+      "arrivals": [
+        1,
+        0
+      ],
+      "mint_include": 0,
+      "cash_access": 1,
+      "mmf_access": 0,
+      "open_days": [
+        1,
+        2
+      ]
+    },
+    {
+      "label": "upfront_cash1_mmf1",
+      "arrivals": [
+        1,
+        0
+      ],
+      "mint_include": 0,
+      "cash_access": 1,
+      "mmf_access": 1,
+      "open_days": [
+        1,
+        2
+      ]
+    },
+    {
+      "label": "uniform_cash0.5_mmf0",
+      "arrivals": [
+        0.5,
+        0.5
+      ],
+      "mint_include": 0,
+      "cash_access": 0.5,
+      "mmf_access": 0,
+      "open_days": [
+        1,
+        2
+      ]
+    },
+    {
+      "label": "uniform_cash0.5_mmf1",
+      "arrivals": [
+        0.5,
+        0.5
+      ],
+      "mint_include": 0,
+      "cash_access": 0.5,
+      "mmf_access": 1,
+      "open_days": [
+        1,
+        2
+      ]
+    },
+    {
+      "label": "uniform_cash1_mmf0",
+      "arrivals": [
+        0.5,
+        0.5
+      ],
+      "mint_include": 0,
+      "cash_access": 1,
+      "mmf_access": 0,
+      "open_days": [
+        1,
+        2
+      ]
+    },
+    {
+      "label": "uniform_cash1_mmf1",
+      "arrivals": [
+        0.5,
+        0.5
+      ],
+      "mint_include": 0,
+      "cash_access": 1,
+      "mmf_access": 1,
+      "open_days": [
+        1,
+        2
+      ]
+    }
+  ],
+  "variants_24h": [
+    {
+      "label": "cash0.5",
+      "arrivals": [
+        1
+      ],
+      "mint_include": 0,
+      "cash_access": 0.5,
+      "mmf_access": 0,
+      "open_days": [
+        1
+      ]
+    },
+    {
+      "label": "cash1",
+      "arrivals": [
+        1
+      ],
+      "mint_include": 0,
+      "cash_access": 1,
+      "mmf_access": 0,
+      "open_days": [
+        1
+      ]
+    }
+  ],
+  "endpoint": "100% with USD0.01 numeric tolerance; USD300m is a conservative lower-bound cohort",
+  "scope": [
+    "48h and one-week disclosures may overlap; never add them or infer exact start dates.",
+    "Both 48h days are assumed open; no actual intraday capacity identified.",
+    "No Tether inflows, CP maturities or borrowing included; missing channels may explain incompatibility.",
+    "3% of mapped liabilities per day cannot pay USD7bn in two days even with unlimited cash; necessary bound about4.26%, not estimated historical capacity.",
+    "Circle cash headroom is a rounded arithmetic diagnostic, not an event-day balance reconstruction.",
+    "Release day3 follows announced depositor access; days4 and6 are sensitivity assumptions, not reported settlement dates."
+  ]
+}
