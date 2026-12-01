@@ -5,6 +5,8 @@ for name in ('index.html','style.css','app.js','data.js','report.html'):shutil.c
 for name in ('results','figures','configs'):shutil.copytree(ROOT/name,out/name,dirs_exist_ok=True)
 (out/'evidence').mkdir(exist_ok=True)
 for name in ('parameter_register.csv','parameter_register.json','source_manifest.json'):shutil.copy2(ROOT/'evidence'/name,out/'evidence'/name)
+if (ROOT/'history').exists():
+ shutil.copytree(ROOT/'history',out/'history',dirs_exist_ok=True,ignore=shutil.ignore_patterns('__pycache__'))
 for name in ('manifest.json','audit.json'):shutil.copy2(ROOT/name,out/name)
 # Midterm rebuild must carry the final experiment entry rather than creating a broken link.
 p=ROOT.parent/'midterm/scripts/build_midterm.py';s=p.read_text()

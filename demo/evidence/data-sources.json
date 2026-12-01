@@ -51,9 +51,9 @@
   {
     "name": "USDT reserve and assurance reports",
     "provider": "Tether",
-    "usage": "Collected for verification",
+    "usage": "Historical aggregate checks",
     "url": "https://tether.to/en/transparency/",
-    "limitations": "Collected reports do not imply an implemented historical USDT reserve simulation. The earlier USDT stress-test starting balance was hypothetical."
+    "limitations": "The historical-check extension uses the March 2022 group reserve snapshot for aggregate payment-feasibility checks. It is not an exact event-day or pure-USDT balance; the earlier USDT stress-test balance was hypothetical."
   },
   {
     "name": "Historical candles and cross-exchange checks",

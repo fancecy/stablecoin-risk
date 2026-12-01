@@ -1,0 +1,38 @@
+[
+  {
+    "source_id": "tether_reserves",
+    "url": "https://assets.ctfassets.net/vyse88cgwfbl/1np5dpcwuHrWJ4AgUgI3Vn/e0dac722de3cea07766e05c52773748b/Tether_Assurance_Consolidated_Reserves_Report_2022-03-31__3_.pdf",
+    "displayed_date": "2022-03-31 snapshot; signed 2022-05-18",
+    "retrieved_utc": "2026-12-01T02:29:21.527324+00:00",
+    "status": "retrieved",
+    "sha256": "88ffd0d6b2d9c7951ac0850a73127948db7224589f4ab25aa5aab8e99687eed3",
+    "file": "tether_reserves.pdf"
+  },
+  {
+    "source_id": "tether_redemptions",
+    "url": "https://tether.io/news/stress-tests-resiliency-and-bank-runs/",
+    "displayed_date": "2022-05-31 issuer statement",
+    "retrieved_utc": "2026-12-01T02:29:22.795456+00:00",
+    "status": "retrieved",
+    "sha256": "751a320b28bb31086389ba9c9bdfcc624a42c330e01d1585e0bd75a41ccc1534",
+    "file": "tether_redemptions.html"
+  },
+  {
+    "source_id": "tether_report_link",
+    "url": "https://tether.io/news/assurance-opinion-once-again-re-affirms-tethers-reserves-fully-backed-reveals-significant-reductions-in-commercial-paper-and-increase-in-us-treasury-bills/",
+    "displayed_date": "Page shows 2022-05-13, inconsistent with 2022-05-18 PDF signature",
+    "retrieved_utc": "2026-12-01T02:29:24.463059+00:00",
+    "status": "retrieved",
+    "sha256": "da7461ae8e55e4ac1db76dc5a2734b1938d660a3cf52e9d68bf250ef61c4fde8",
+    "file": "tether_report_link.html"
+  },
+  {
+    "source_id": "fed_usdc",
+    "url": "https://www.federalreserve.gov/econres/notes/feds-notes/in-the-shadow-of-bank-run-lessons-from-the-silicon-valley-bank-failure-and-its-impact-on-stablecoins-20251217.html",
+    "displayed_date": "2025-12-17 retrospective",
+    "retrieved_utc": "2026-12-01T02:29:26.050902+00:00",
+    "status": "retrieved",
+    "sha256": "71e3bd5df8ad42f00a82cfd127d1d3f21e7e8028d79b459842a1460a976a6943",
+    "file": "fed_usdc.html"
+  }
+]

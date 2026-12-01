@@ -1,0 +1,489 @@
+{
+  "calibration_event": "USDC_SVB_2023",
+  "external_case": "USDT_May_2022",
+  "axes": {
+    "payment_capacity_fraction": [
+      0.005,
+      0.01,
+      0.02,
+      0.03,
+      0.05,
+      0.1
+    ],
+    "sale_capacity_fraction": [
+      0,
+      0.001,
+      0.005,
+      0.01,
+      0.025,
+      0.05,
+      0.1
+    ],
+    "settlement_days": [
+      0,
+      1,
+      2
+    ],
+    "haircut": [
+      0,
+      0.005,
+      0.01
+    ]
+  },
+  "circle_nuisance": [
+    {
+      "label": "weekend_mint0",
+      "arrivals": [
+        0.5,
+        0.5,
+        0,
+        0,
+        0
+      ],
+      "mint_include": 0,
+      "cash_access": 1,
+      "mmf_access": 0,
+      "open_days": [
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "label": "weekend_mint1",
+      "arrivals": [
+        0.5,
+        0.5,
+        0,
+        0,
+        0
+      ],
+      "mint_include": 1,
+      "cash_access": 1,
+      "mmf_access": 0,
+      "open_days": [
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "label": "business_mint0",
+      "arrivals": [
+        0,
+        0,
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "mint_include": 0,
+      "cash_access": 1,
+      "mmf_access": 0,
+      "open_days": [
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "label": "business_mint1",
+      "arrivals": [
+        0,
+        0,
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "mint_include": 1,
+      "cash_access": 1,
+      "mmf_access": 0,
+      "open_days": [
+        3,
+        4,
+        5
+      ]
+    }
+  ],
+  "tether_nuisance": [
+    {
+      "label": "front_cash0.5_mmf0_openseven",
+      "arrivals": [
+        0.4,
+        0.25,
+        0.15,
+        0.1,
+        0.1,
+        0,
+        0
+      ],
+      "mint_include": 0,
+      "cash_access": 0.5,
+      "mmf_access": 0,
+      "open_days": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "label": "front_cash0.5_mmf0_openfive",
+      "arrivals": [
+        0.4,
+        0.25,
+        0.15,
+        0.1,
+        0.1,
+        0,
+        0
+      ],
+      "mint_include": 0,
+      "cash_access": 0.5,
+      "mmf_access": 0,
+      "open_days": [
+        1,
+        2,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "label": "front_cash0.5_mmf1_openseven",
+      "arrivals": [
+        0.4,
+        0.25,
+        0.15,
+        0.1,
+        0.1,
+        0,
+        0
+      ],
+      "mint_include": 0,
+      "cash_access": 0.5,
+      "mmf_access": 1,
+      "open_days": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "label": "front_cash0.5_mmf1_openfive",
+      "arrivals": [
+        0.4,
+        0.25,
+        0.15,
+        0.1,
+        0.1,
+        0,
+        0
+      ],
+      "mint_include": 0,
+      "cash_access": 0.5,
+      "mmf_access": 1,
+      "open_days": [
+        1,
+        2,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "label": "front_cash1_mmf0_openseven",
+      "arrivals": [
+        0.4,
+        0.25,
+        0.15,
+        0.1,
+        0.1,
+        0,
+        0
+      ],
+      "mint_include": 0,
+      "cash_access": 1,
+      "mmf_access": 0,
+      "open_days": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "label": "front_cash1_mmf0_openfive",
+      "arrivals": [
+        0.4,
+        0.25,
+        0.15,
+        0.1,
+        0.1,
+        0,
+        0
+      ],
+      "mint_include": 0,
+      "cash_access": 1,
+      "mmf_access": 0,
+      "open_days": [
+        1,
+        2,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "label": "front_cash1_mmf1_openseven",
+      "arrivals": [
+        0.4,
+        0.25,
+        0.15,
+        0.1,
+        0.1,
+        0,
+        0
+      ],
+      "mint_include": 0,
+      "cash_access": 1,
+      "mmf_access": 1,
+      "open_days": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "label": "front_cash1_mmf1_openfive",
+      "arrivals": [
+        0.4,
+        0.25,
+        0.15,
+        0.1,
+        0.1,
+        0,
+        0
+      ],
+      "mint_include": 0,
+      "cash_access": 1,
+      "mmf_access": 1,
+      "open_days": [
+        1,
+        2,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "label": "uniform_cash0.5_mmf0_openseven",
+      "arrivals": [
+        0.14285714285714285,
+        0.14285714285714285,
+        0.14285714285714285,
+        0.14285714285714285,
+        0.14285714285714285,
+        0.14285714285714285,
+        0.14285714285714285
+      ],
+      "mint_include": 0,
+      "cash_access": 0.5,
+      "mmf_access": 0,
+      "open_days": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "label": "uniform_cash0.5_mmf0_openfive",
+      "arrivals": [
+        0.14285714285714285,
+        0.14285714285714285,
+        0.14285714285714285,
+        0.14285714285714285,
+        0.14285714285714285,
+        0.14285714285714285,
+        0.14285714285714285
+      ],
+      "mint_include": 0,
+      "cash_access": 0.5,
+      "mmf_access": 0,
+      "open_days": [
+        1,
+        2,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "label": "uniform_cash0.5_mmf1_openseven",
+      "arrivals": [
+        0.14285714285714285,
+        0.14285714285714285,
+        0.14285714285714285,
+        0.14285714285714285,
+        0.14285714285714285,
+        0.14285714285714285,
+        0.14285714285714285
+      ],
+      "mint_include": 0,
+      "cash_access": 0.5,
+      "mmf_access": 1,
+      "open_days": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "label": "uniform_cash0.5_mmf1_openfive",
+      "arrivals": [
+        0.14285714285714285,
+        0.14285714285714285,
+        0.14285714285714285,
+        0.14285714285714285,
+        0.14285714285714285,
+        0.14285714285714285,
+        0.14285714285714285
+      ],
+      "mint_include": 0,
+      "cash_access": 0.5,
+      "mmf_access": 1,
+      "open_days": [
+        1,
+        2,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "label": "uniform_cash1_mmf0_openseven",
+      "arrivals": [
+        0.14285714285714285,
+        0.14285714285714285,
+        0.14285714285714285,
+        0.14285714285714285,
+        0.14285714285714285,
+        0.14285714285714285,
+        0.14285714285714285
+      ],
+      "mint_include": 0,
+      "cash_access": 1,
+      "mmf_access": 0,
+      "open_days": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "label": "uniform_cash1_mmf0_openfive",
+      "arrivals": [
+        0.14285714285714285,
+        0.14285714285714285,
+        0.14285714285714285,
+        0.14285714285714285,
+        0.14285714285714285,
+        0.14285714285714285,
+        0.14285714285714285
+      ],
+      "mint_include": 0,
+      "cash_access": 1,
+      "mmf_access": 0,
+      "open_days": [
+        1,
+        2,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "label": "uniform_cash1_mmf1_openseven",
+      "arrivals": [
+        0.14285714285714285,
+        0.14285714285714285,
+        0.14285714285714285,
+        0.14285714285714285,
+        0.14285714285714285,
+        0.14285714285714285,
+        0.14285714285714285
+      ],
+      "mint_include": 0,
+      "cash_access": 1,
+      "mmf_access": 1,
+      "open_days": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "label": "uniform_cash1_mmf1_openfive",
+      "arrivals": [
+        0.14285714285714285,
+        0.14285714285714285,
+        0.14285714285714285,
+        0.14285714285714285,
+        0.14285714285714285,
+        0.14285714285714285,
+        0.14285714285714285
+      ],
+      "mint_include": 0,
+      "cash_access": 1,
+      "mmf_access": 1,
+      "open_days": [
+        1,
+        2,
+        5,
+        6,
+        7
+      ]
+    }
+  ],
+  "endpoint_tolerance": 0.99,
+  "interpretation": "Set calibration with aggregate constraints. External retrospective consistency check, not blind out-of-sample validation. No parameter retuning on Tether.",
+  "limitations": [
+    "Request volumes are conditioning inputs, not predicted outputs.",
+    "No independent daily queue/settlement observations; cannot score path accuracy or infer causal intervention effects.",
+    "All distributions, processing capacities and asset access choices are assumptions.",
+    "Tether statement is issuer self-report; exact week unspecified.",
+    "Balance snapshots predate events; published/signed after stress.",
+    "99% clearance is a model tolerance; 100% sensitivity also reported.",
+    "No statistical confidence interval or probabilistic success rate.",
+    "Tether minting inflows and commercial-paper maturities are omitted, not observed to be zero."
+  ]
+}

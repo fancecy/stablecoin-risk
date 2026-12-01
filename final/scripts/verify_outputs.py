@@ -27,5 +27,5 @@ assert (rev.a_better+rev.b_better+rev.ties==rev.eligible_scenarios).all()
 for p in (ROOT.parent/'demo/final').glob('*.html'):
  for target in re.findall(r'(?:href|src)="([^\"]+)"',p.read_text()):
   if target.startswith(('http','#','mailto:','data:')):continue
-  assert (p.parent/target.split('#')[0]).exists(),(p,target)
+  assert (p.parent/target.split('#')[0].split('?')[0]).exists(),(p,target)
 print('PASS: capacity allocations, full grids, relative costs/benefits, feasible cost minima, rank counts and local page links')

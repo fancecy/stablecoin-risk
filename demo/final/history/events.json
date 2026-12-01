@@ -1,0 +1,53 @@
+[
+  {
+    "id": "USDC_SVB_2023",
+    "cash": 10779090568.0,
+    "treasury": 31677326857.0,
+    "mmf": 0,
+    "total_assets": 42456417425.0,
+    "total_liabilities": 42404871070.0,
+    "token_liabilities": 42404871070.0,
+    "restricted_cash": 3300000000.0,
+    "release_day": 3,
+    "horizon": 5,
+    "requests_total": 3800000000.0,
+    "mint_total": 800000000.0,
+    "mint_weights": [
+      0,
+      0,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333
+    ],
+    "snapshot": "2023-02-28",
+    "observation": "March 13\u201315 processed redemptions and backlog broadly cleared by March 15",
+    "request_status": "Processed aggregate used as conditional cohort size; actual arrivals unknown"
+  },
+  {
+    "id": "USDT_May_2022",
+    "cash": 4100485805,
+    "treasury": 39199221428,
+    "mmf": 6798150552,
+    "total_assets": 82424821101,
+    "total_liabilities": 82262430079,
+    "token_liabilities": 82188190813,
+    "restricted_cash": 0,
+    "release_day": 99,
+    "horizon": 7,
+    "requests_total": 10000000000.0,
+    "mint_total": 0,
+    "mint_weights": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "snapshot": "2022-03-31",
+    "observation": "Issuer reports USD 10bn requests fulfilled within one unspecified week, statement May 31",
+    "request_status": "Issuer-reported cohort; no exact daily dates or independent cash-settlement log",
+    "balance_scope": "Group reserve proxy; aggregate digital-token liabilities include non-USDT tokens. No exact event-day or pure-USDT balance inferred."
+  }
+]

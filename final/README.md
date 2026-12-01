@@ -43,3 +43,7 @@ The historical reference uses February reserve amounts and March restricted depo
 - `manifest.json`, `audit.json`: hashes, experimental dimensions and accounting checks.
 
 The original midterm default has instantaneous settlement and unequal resource allocations. It must not be compared directly with this final default without acknowledging those changes.
+
+Historical aggregate calibration and external checks (2026-12-01)
+
+Run `python final/history/run.py`, then `python final/history/build.py`, followed by the report and packaging scripts. The separate historical validator includes minting and a payment throughput ceiling; it does not refit the intervention engine or validate its policy rankings. USDC filters shared parameter sets; Tether is a retrospective external case, not a blind test. Full evidence, protocol, failed cases and daily ledgers live in final/history.

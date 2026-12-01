@@ -1,0 +1,22 @@
+{
+  "parameter_sets": 378,
+  "simulation_runs": 7560,
+  "daily_rows": 49896,
+  "retained_usdc": 189,
+  "retained_usdc_100": 189,
+  "external_all_compatible": 9,
+  "external_some_only": 54,
+  "external_none": 126,
+  "external_all_100": 9,
+  "min_retained_processing_fraction": 0.03,
+  "max_accounting_error": 6.577372550964355e-05,
+  "interpretation": "Set calibration with aggregate constraints. External retrospective consistency check, not blind out-of-sample validation. No parameter retuning on Tether.",
+  "hashes": {
+    "model.py": "b150141ad31f45428929fc5d8f4ffac5bcdfac78157dc3d43d829bcdb731d73d",
+    "run.py": "86265400c30cde22e65385eb0acbd26a56863650e29ee116d7540fcc38eadf28",
+    "events.json": "038c45203b4a400c60cc4032ece915bdf4843c3a4300a1c1d73b1093000c1575",
+    "protocol.json": "e5ff3e4175826589cc3b09ab9473a89fe799e56a2579643c413941c1fde12fe5",
+    "manifest.json": "f088e7e0e881c33f538a2f194da3fcda4565f135dc299f15f984ee78596ebbb8",
+    "balance.json": "000bbc578a3568258a1391959953228c0ada7dbee31508aa9e75d54c6a4f5a79"
+  }
+}

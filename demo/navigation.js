@@ -5,7 +5,7 @@
  if(!nav)return;
  const links=[...nav.querySelectorAll('.section-links a')];
  const frame=document.getElementById('final-frame');
- const embedded={'intervention-comparison':'fairness','funding-rules':'funding-mechanics','parameter-evidence':'evidence'};
+ const embedded={'intervention-comparison':'fairness','funding-rules':'funding-mechanics','parameter-evidence':'evidence','historical-validation':'historical-validation'};
  function position(id){
   if(embedded[id]){
    try{const el=frame?.contentDocument?.getElementById(embedded[id]);
