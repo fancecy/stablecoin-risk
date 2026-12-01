@@ -12,28 +12,33 @@
   <script defer src="data.js"></script>
   <script defer src="app.js"></script>
   <script defer src="final-embed.js"></script>
+  <script defer src="navigation.js"></script>
 </head>
 <body>
   <a class="skip" href="#simulation">Skip to the stress test</a>
 
-  <nav class="topbar">
-    <a class="brand" href="index.html"><span class="brand-peg" aria-hidden="true">$1.00</span>Stablecoin risk research</a>
-    <div class="topbar-links">
-      <span class="course">FTEC5510 midterm prototype</span>
-      <a href="#final-experiments">Stress Testing and Intervention Analysis</a>
+  <nav class="topbar site-navigation" aria-label="Main navigation">
+    <div class="navigation-heading"><a class="brand" href="#overview"><span class="brand-peg" aria-hidden="true">$1.00</span>Stablecoin risk research</a><a class="navigation-report" href="final/report.html">Results report</a></div>
+    <div class="section-links" aria-label="Research sections">
+      <a href="#overview">Overview</a>
+      <a href="#historical-events">Historical events</a>
+      <a href="#simulation">Original stress test</a>
+      <a href="#final-experiments">Intervention analysis</a>
+      <a href="#intervention-comparison">Common budgets</a>
+      <a href="#funding-rules">Debt &amp; repayment</a>
+      <a href="#parameter-evidence">Parameter evidence</a>
       <a href="#data-sources">Data sources</a>
-      <a href="report-en.html">Research report</a>
     </div>
   </nav>
 
   <main>
-    <header class="hero">
+    <header id="overview" class="hero">
       <h1>Stablecoin depegging risk prediction and reserve stress testing</h1>
       <p class="lead">Six episodes when a stablecoin drifted from one dollar, and a balance-sheet stress test of how USDC's issuer could have met redemptions when its cash was frozen at Silicon Valley Bank.</p>
       <p class="scope">Recovery here means clearing the redemption backlog, not restoring the market price. Results are conditional simulations, not causal estimates. <a href="report-en.html">Methods and limitations</a></p>
     </header>
 
-    <section class="history" aria-labelledby="history-heading">
+    <section id="historical-events" class="history" aria-labelledby="history-heading">
       <h2 id="history-heading" class="visually-hidden">Historical event windows</h2>
       <ol id="events" class="timeline" aria-label="Historical events, in date order"></ol>
 

@@ -929,3 +929,14 @@ h3 {
   body { background: #fff; }
   .lab-layout { grid-template-columns: 1fr; }
 }
+
+/* Persistent section navigation, shared by desktop and mobile. */
+.site-navigation{display:block;padding:12px var(--gutter) 0;background:var(--paper);z-index:30}
+.navigation-heading{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:8px}
+.navigation-report{font-size:14px;white-space:nowrap}
+.section-links{display:flex;gap:4px;overflow-x:auto;scrollbar-width:thin;padding:0 0 8px}
+.section-links a{flex:none;padding:9px 12px;border-radius:5px;text-decoration:none;color:var(--ink-2);font-size:14px;font-weight:550;white-space:nowrap;min-height:40px}
+.section-links a:hover{background:var(--green-tint)}
+.section-links a[aria-current="location"]{background:var(--green);color:white}
+.site-navigation a:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+@media(max-width:560px){.site-navigation{padding-top:10px}.site-navigation .brand{font-size:14px;gap:6px}.navigation-report{font-size:13px}.section-links a{padding:10px;font-size:14px}.navigation-heading{gap:8px}}

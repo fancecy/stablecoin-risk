@@ -96,7 +96,7 @@ def build(data, out):
     (out/'manifest.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2))
     payload=dict(events=events,balance=evidence,policy=DEFAULT_POLICY,path_fields=PATH_FIELDS,grid=compact,boundaries=boundaries,manifest=manifest)
     (out/'data.js').write_text('window.STUDY = '+json.dumps(payload,ensure_ascii=False,separators=(',',':'),allow_nan=False)+';\n')
-    for name in ['index.html','app.js','style.css','report-en.html','final-embed.js']:shutil.copy2(ROOT/'midterm_web'/name,out/name)
+    for name in ['index.html','app.js','style.css','report-en.html','final-embed.js','navigation.js']:shutil.copy2(ROOT/'midterm_web'/name,out/name)
     final_demo = ROOT.parent/'demo'/'final'
     if final_demo.exists(): shutil.copytree(final_demo, out/'final', dirs_exist_ok=True)
     for source_file in (ROOT/'midterm_web'/'evidence').glob('data-sources.*'):
