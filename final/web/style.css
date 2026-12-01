@@ -4,26 +4,25 @@
 
 #historical-validation table{table-layout:fixed;min-width:620px;width:100%}#historical-validation td,#historical-validation th{white-space:normal;text-align:left;overflow-wrap:anywhere}#historical-validation h3{margin-top:24px}
 
-/* Separate each research question into a clearly bounded chapter. */
-main > section { --section-accent:#286c96; margin-top:48px; padding:28px; border:1px solid #d5e0e8; border-top:5px solid var(--section-accent); border-radius:12px; background:#fff; box-shadow:0 5px 16px #16354a06; }
-main > section > h2 { margin:-28px -28px 24px; padding:23px 28px; border-bottom:1px solid #dce5eb; background:#edf4fa; color:#173d59; font-size:28px; line-height:1.25; border-radius:8px 8px 0 0; }
-main > section > .eyebrow:first-child {margin:0 0 12px;font-size:14px;}
-main > section > .eyebrow + h2 {margin-top:0;}
-#fairness {--section-accent:#69549a;background:#fcfbff;}
-#fairness > h2 {background:#f0edf8;color:#4f3f77;}
-#funding-mechanics {--section-accent:#a56c23;background:#fffdfa;}
-#funding-mechanics > h2 {background:#faf1e3;color:#7a511c;}
-#historical-validation {--section-accent:#18796e;background:#fbfefd;}
-#historical-validation > h2 {background:#e8f4ef;color:#185c53;}
-#evidence {--section-accent:#536574;background:#f8fafc;}
-#evidence > h2 {background:#eaf0f4;color:#344b5d;}
-#limitations {--section-accent:#95613b;background:#fffcf8;}
-#limitations > h2 {background:#f8eee3;color:#795033;}
-#historical-evidence-update {margin-top:40px;padding:24px;border:1px solid #aacfc5;border-left:5px solid #18796e;border-radius:8px;background:#f0f8f5;}
-#historical-evidence-update > h3:first-child {margin-top:0;font-size:24px;color:#185c53;}
-.embedded {background:transparent;}
-.embedded main {padding:0 2px 8px;}
-.embedded main > #experiment {margin-top:24px;padding:28px;border-top:5px solid var(--section-accent);}
-main > section h3 {line-height:1.35;}
-@media(max-width:700px){main > section,.embedded main > #experiment{padding:20px 16px;margin-top:32px}main > section > h2{margin:-20px -16px 20px;padding:20px 16px;font-size:24px}#historical-evidence-update{padding:18px 14px;margin-top:28px}}
-@media print{main > section{box-shadow:none;break-before:page}}
+/* Research workbench. Design review follows unslop by Damir Sokolovsky
+   https://heydamir.design/unslop — CC BY 4.0. */
+:root{font-family:"Helvetica Neue",Arial,sans-serif;color:#17232f;background:#f7f8fa;font-size:16px;font-synthesis:none}
+body{line-height:1.6;font-variant-numeric:tabular-nums}main{max-width:1440px;padding:48px 32px}h1,h2,h3{font-weight:500;letter-spacing:0}h1{font-size:clamp(36px,4.5vw,60px);line-height:1.1}h2{font-size:28px;line-height:1.25}h3{font-size:20px;line-height:1.4}p,li{line-height:1.65}a{color:#195d9e}header{padding:16px 32px;align-items:center}header>a{font-weight:500}.lead{font-size:20px;color:#465462}.eyebrow{font-size:14px;letter-spacing:0;font-weight:400;color:#637180;text-transform:none}
+main > section{margin-top:48px;padding:32px;border:1px solid #d8dfe5;border-top:2px solid #8997a4;border-radius:8px;background:#fff;box-shadow:none}
+main > section > h2{margin:0 0 24px;padding:0 0 24px;border:0;border-bottom:1px solid #d8dfe5;border-radius:0;background:transparent;color:#17232f;font-size:28px;line-height:1.25}
+#fairness,#funding-mechanics,#historical-validation,#evidence,#limitations{background:#fff;--section-accent:#8997a4}
+#fairness > h2,#funding-mechanics > h2,#historical-validation > h2,#evidence > h2,#limitations > h2{background:transparent;color:#17232f}
+main > section > .eyebrow:first-child{margin:0 0 8px;font-size:14px}main > section > .eyebrow + h2{margin-top:0}
+.controls{gap:24px;margin:24px 0 32px}.controls label,label{font-size:14px;font-weight:500;color:#465462}select{font:inherit;font-size:16px;color:#17232f;border:1px solid #b8c3ce;border-radius:8px;padding:12px;margin-top:8px;min-height:48px;background:#fff}button{background:#195d9e;border-radius:8px;font-size:14px;padding:12px 16px;min-height:44px;margin:8px 8px 8px 0}button:hover{background:#144b80}
+.charts{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:24px;align-items:start}article{padding:24px;border:1px solid #d8dfe5;border-radius:8px;background:#fff}article h3{margin:0 0 8px}article p{font-size:14px;color:#637180;margin:0 0 24px}.legend{gap:16px 24px;margin:24px 0;font-size:14px;color:#465462}
+svg text{font-family:ui-monospace,SFMono-Regular,monospace;fill:#637180}table{font-size:14px;margin:24px 0}td,th{padding:16px;border-color:#e4e9ed}th{font-weight:500;background:#f1f3f5;color:#465462}tbody tr:hover{background:#f8fafc}.scroll{border-radius:4px}
+.disclosure,.note{background:#f0f3f6;border-left:2px solid #8296a8;padding:16px 20px;color:#465462}.warning{background:#fcf5e9;border-color:#9c7131;padding:16px 20px}.source{padding:24px 0;border-color:#d8dfe5}.source p{font-size:14px}.badge{font-size:14px;color:#637180}
+#historical-validation table{min-width:640px}#historical-validation h3{margin:32px 0 12px}#historical-validation p{max-width:100ch}
+#historical-evidence-update{margin-top:40px;padding:24px;border:1px solid #cbd6e0;border-left:3px solid #195d9e;border-radius:8px;background:#f7f9fb}
+#historical-evidence-update > h3:first-child{margin:0 0 16px;font-size:24px;color:#17232f}
+.embedded{background:transparent}.embedded main{padding:0 0 8px}.embedded main > #experiment{margin-top:24px;padding:32px;border-top:2px solid #8997a4}
+footer{background:#eef1f4;border-color:#d8dfe5;font-size:14px;color:#637180}
+:focus-visible{outline:2px solid #195d9e;outline-offset:4px}button,a,select{transition:color 160ms ease-out,background-color 160ms ease-out,border-color 160ms ease-out}
+@media(max-width:900px){.charts{grid-template-columns:1fr}}
+@media(max-width:700px){main{padding:32px 16px}main > section,.embedded main > #experiment{padding:24px 16px;margin-top:32px}main > section > h2{margin:0 0 24px;padding:0 0 20px;font-size:24px}.controls{gap:16px;grid-template-columns:1fr}#historical-evidence-update{padding:20px 16px;margin-top:32px}article{padding:20px 16px}header{padding:16px}header nav{gap:16px}.lead{font-size:18px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
