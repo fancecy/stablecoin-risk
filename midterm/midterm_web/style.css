@@ -940,3 +940,18 @@ h3 {
 .section-links a[aria-current="location"]{background:var(--green);color:white}
 .site-navigation a:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
 @media(max-width:560px){.site-navigation{padding-top:10px}.site-navigation .brand{font-size:14px;gap:6px}.navigation-report{font-size:13px}.section-links a{padding:10px;font-size:14px}.navigation-heading{gap:8px}}
+
+/* Research chapters: stronger boundaries without changing the experiments. */
+main > section { margin-top:64px; padding:32px; border:1px solid #d5dfe3; border-top:5px solid var(--chapter-accent,#126e72); border-radius:14px; background:#fff; }
+#historical-events { --chapter-accent:#126e72; background:#eff7f5; }
+#simulation { --chapter-accent:#356695; background:#f0f5fb; }
+#final-experiments { --chapter-accent:#514f87; background:#f0eff7; }
+#data-sources { --chapter-accent:#8c662b; background:#faf5eb; }
+main > section > .section-head, .lab > .section-head:first-child { margin-top:0; padding:4px 0 28px; border-top:0; }
+.chapter-heading { font-size:clamp(28px,3vw,42px); margin:0 0 12px; color:#15363c; }
+.chapter-intro { max-width:74ch; margin:0 0 30px; color:#465f65; }
+#final-experiments > .section-head h2 { color:#403c71; }
+#data-sources > .section-head h2 { color:#765321; }
+.lab-layout + .section-head { margin-top:48px; border-top:2px solid #bbcddd; }
+@media(max-width:700px){main > section{padding:20px 14px;margin-top:40px;border-radius:10px}.chapter-heading{font-size:28px}main > section > .section-head{padding-bottom:22px}}
+@media print{main > section{break-before:page;border:0;background:#fff;padding:0}}

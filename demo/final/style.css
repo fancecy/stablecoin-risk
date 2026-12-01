@@ -3,3 +3,27 @@
 .embedded>header,.embedded>footer,.embedded main>.eyebrow,.embedded main>h1,.embedded main>.lead,.embedded main>.disclosure{display:none}.embedded main{padding:0;max-width:none}.embedded #experiment{margin-top:0;border-top:0;padding-top:10px}
 
 #historical-validation table{table-layout:fixed;min-width:620px;width:100%}#historical-validation td,#historical-validation th{white-space:normal;text-align:left;overflow-wrap:anywhere}#historical-validation h3{margin-top:24px}
+
+/* Separate each research question into a clearly bounded chapter. */
+main > section { --section-accent:#286c96; margin-top:48px; padding:28px; border:1px solid #d5e0e8; border-top:5px solid var(--section-accent); border-radius:12px; background:#fff; box-shadow:0 5px 16px #16354a06; }
+main > section > h2 { margin:-28px -28px 24px; padding:23px 28px; border-bottom:1px solid #dce5eb; background:#edf4fa; color:#173d59; font-size:28px; line-height:1.25; border-radius:8px 8px 0 0; }
+main > section > .eyebrow:first-child {margin:0 0 12px;font-size:14px;}
+main > section > .eyebrow + h2 {margin-top:0;}
+#fairness {--section-accent:#69549a;background:#fcfbff;}
+#fairness > h2 {background:#f0edf8;color:#4f3f77;}
+#funding-mechanics {--section-accent:#a56c23;background:#fffdfa;}
+#funding-mechanics > h2 {background:#faf1e3;color:#7a511c;}
+#historical-validation {--section-accent:#18796e;background:#fbfefd;}
+#historical-validation > h2 {background:#e8f4ef;color:#185c53;}
+#evidence {--section-accent:#536574;background:#f8fafc;}
+#evidence > h2 {background:#eaf0f4;color:#344b5d;}
+#limitations {--section-accent:#95613b;background:#fffcf8;}
+#limitations > h2 {background:#f8eee3;color:#795033;}
+#historical-evidence-update {margin-top:40px;padding:24px;border:1px solid #aacfc5;border-left:5px solid #18796e;border-radius:8px;background:#f0f8f5;}
+#historical-evidence-update > h3:first-child {margin-top:0;font-size:24px;color:#185c53;}
+.embedded {background:transparent;}
+.embedded main {padding:0 2px 8px;}
+.embedded main > #experiment {margin-top:24px;padding:28px;border-top:5px solid var(--section-accent);}
+main > section h3 {line-height:1.35;}
+@media(max-width:700px){main > section,.embedded main > #experiment{padding:20px 16px;margin-top:32px}main > section > h2{margin:-20px -16px 20px;padding:20px 16px;font-size:24px}#historical-evidence-update{padding:18px 14px;margin-top:28px}}
+@media print{main > section{box-shadow:none;break-before:page}}
