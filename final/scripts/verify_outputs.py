@@ -19,7 +19,7 @@ for _,r in d.iterrows():
  assert abs(r.backlog_dollar_days_avoided-(base.loc[r.scenario_id].backlog_dollar_days-r.backlog_dollar_days))<.01
 cand=pd.read_csv(ROOT/'results/cost_budget_candidates.csv');co=pd.read_csv(ROOT/'results/equal_cost_comparison.csv')
 for _,r in co.iterrows():
- valid=cand[(cand.strategy==r.strategy)&cand.solvent_throughout&(cand.economic_cost<=r.cost_ceiling_usd)]
+ valid=cand[(cand.strategy==r.strategy)&cand.viable_throughout&(cand.economic_cost<=r.cost_ceiling_usd)]
  assert bool(r.feasible)==(len(valid)>0)
  if len(valid):assert abs(r.backlog_dollar_days-valid.backlog_dollar_days.min())<.01
 rev=pd.read_csv(ROOT/'results/ranking_reversals.csv')

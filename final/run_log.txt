@@ -21,22 +21,23 @@ configurations 3000
   "cost_candidate_runs": 105,
   "mechanism_runs": 45,
   "policy_sensitivity_runs": 180,
-  "ledger_rows_checked": 528600,
+  "funding_resolution_runs": 120,
+  "ledger_rows_checked": 532200,
   "max_accounting_error_usd": 6.836652755737305e-05,
   "python": "3.13.5",
   "hashes": {
-    "model.py": "cb7081f8f2a8de7ddf92479cd3772a5ae0ddb4e79b27e3ed04ce6f954b618d19",
-    "scripts/run_experiments.py": "42fe29b111843f7fd95aaec21a00d2918d0f7d2877d724cb42cbea4067a340cd",
+    "model.py": "e47f6031afa3938ca46d998d654bbfe467b00d676acc320dc83d13e7642f70e0",
+    "scripts/run_experiments.py": "966333833967cfe1ef881fcda2330943b988d72a63722af48b8dfbeb6a76b5bc",
     "configs/balance.json": "000bbc578a3568258a1391959953228c0ada7dbee31508aa9e75d54c6a4f5a79",
-    "configs/historical_reference.json": "6b789f92c51b292de1b3b585c1d560402b7aecba3482e3a8d8ed9b5e8576d113",
-    "configs/hypothetical_stress.json": "40517ccf801336bb5deb36ba16338958dcc6da191b3b8b258ab052f522841480",
-    "evidence/parameter_register.json": "0a9501f3d99be58d9fb48ddad3124763e524c87296733c0e70769a5f1bbe54d7"
+    "configs/historical_reference.json": "bea28b12164fd7a06640546b908226c8aac08341c90fced43a96b3250a6901dc",
+    "configs/hypothetical_stress.json": "32820be985c7713c99ee2869a8467a7491faf8f37422efc46fe60a16fb3efd7f",
+    "evidence/parameter_register.json": "625fac6fd7035041399f16bb6d9029a62ccbc0ec591e39b78f8d15f9a219c5a3"
   },
   "limits": [
     "Equal capacity is not equal cost; cost-feasible optima are grid- and scenario-specific.",
     "Cash buffer is prepositioned; rebalancing is post-event.",
-    "Negative-equity paths are diagnostic accounting projections; excluded from valid rankings.",
-    "No loan repayment or default resolution; debt remains payable.",
+    "Default or negative reserve-equity paths are excluded from valid rankings; stop rules are hypothetical, not legal insolvency findings.",
+    "Surplus cash repays interest then principal; maturity day 30 by default. Default freezes new discretionary activity, preserves claims and accrues simple interest. No legal recovery waterfall is estimated.",
     "Asset access and funding terms are assumed, not verified historical rights.",
     "Request flows are exogenous; no minting, confidence feedback or price process.",
     "Historical reference is incomplete and uses a cross-date balance mapping."

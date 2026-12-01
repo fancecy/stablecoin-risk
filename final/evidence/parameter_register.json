@@ -167,5 +167,57 @@
     "sha256": "",
     "meaning": "Alternative request-arrival paths",
     "limitation": "No verified daily request log; do not calibrate arrivals from processed volumes"
+  },
+  {
+    "parameter": "Fund access mechanism",
+    "value": "Fund-share redemption; not direct control of underlying securities",
+    "unit": "mechanism",
+    "status": "later_filing_context",
+    "source_id": "circle_sec_2024",
+    "url": "https://www.sec.gov/Archives/edgar/data/1876042/000095012324007245/filename1.htm",
+    "publication": "2024-08-06 draft; subsequently made public",
+    "retrieved_utc": "2026-12-01T01:34:47.722279+00:00",
+    "sha256": "",
+    "meaning": "2024 filing describes redeeming fund shares to replenish cash and no control of underlying fund decisions",
+    "limitation": "Later disclosure does not certify March 2023 cutoffs, settlement or pledge rights. Direct archive returned HTTP 403; page text checked through web retrieval."
+  },
+  {
+    "parameter": "Hourly flow availability",
+    "value": "Chart description only; no request log",
+    "unit": "coverage",
+    "status": "official_retrospective_corroboration",
+    "source_id": "fed_accessible",
+    "url": "https://www.federalreserve.gov/econres/notes/feds-notes/in-the-shadow-of-bank-run-lessons-from-the-silicon-valley-bank-failure-and-its-impact-on-stablecoins-accessible-20251217.htm",
+    "publication": "2025-12-17",
+    "retrieved_utc": "2026-12-01T01:34:49.694694+00:00",
+    "sha256": "6d722477f30055e677914813e680deffd243ed59e575a81875f887e7674f2db4",
+    "meaning": "Accessible page describes net issuance movements",
+    "limitation": "Net issuance is not gross redemption requests; no numerical arrival series imported"
+  },
+  {
+    "parameter": "Debt repayment and maturity",
+    "value": "Surplus sweep; day 30 maturity; optional one-time rollover",
+    "unit": "policy",
+    "status": "assumption",
+    "source_id": "",
+    "url": "",
+    "publication": "",
+    "retrieved_utc": "",
+    "sha256": "",
+    "meaning": "Interest paid before principal; collateral released as principal falls",
+    "limitation": "Hypothetical contract, not an executed historical loan. Rollover requires paid interest and adequate collateral."
+  },
+  {
+    "parameter": "Resolution rule",
+    "value": "Suspend new payments, credit draws and sales following default",
+    "unit": "policy",
+    "status": "assumption",
+    "source_id": "",
+    "url": "",
+    "publication": "",
+    "retrieved_utc": "",
+    "sha256": "",
+    "meaning": "Retain assets, pending settlements, outstanding claims and simple interest",
+    "limitation": "Reserve-pool shortfall is not a finding of issuer legal bankruptcy; no legal recovery waterfall modelled"
   }
 ]

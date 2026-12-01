@@ -24,7 +24,9 @@ Open `demo/final/index.html` or serve the repository's `demo` folder. The final 
 - An additional strategy rebalances reserves after the shock, with a finite activation window, limited total proactive conversion, the same sale cap as reactive liquidation, haircut, and settlement receivables.
 - Sale proceeds are unavailable until settlement. Credit can bridge unsettled proceeds. Receivables remain assets but cannot be pledged in this simplified model.
 - Costs include asset-sale losses, financing, commitment fees, a 30-day prepositioning opportunity charge, and a retained-cash carry proxy for rebalancing. This is a declared accounting convention, not an estimated return model.
-- Negative-equity paths are retained for diagnostics and excluded from feasible rankings. No debt repayment, refinancing or insolvency resolution is implemented.
+- Surplus cash pays accrued interest then principal. Credit is revolving before maturity; principal repayment releases collateral. Default maturity is day 30. One optional rollover at 12% is permitted only with paid interest and adequate collateral.
+- Negative reserve equity, unpaid maturity or unmet collateral calls stop new payments, credit draws and sales. Pending proceeds, deposit releases, debt and interest survive. This is a conservative model convention, not a legal bankruptcy or recovery waterfall. Rankings exclude all such paths.
+- The 120 funding checks vary maturity, rollover permission, collateral tightening and pledge permission. See results/funding_resolution_sensitivity.csv and funding_before_after.csv.
 
 ## Evidence limits
 

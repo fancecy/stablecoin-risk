@@ -50,7 +50,7 @@ class ModelTests(unittest.TestCase):
   # Same budget allocation, immediate settlement: original midterm model equivalence.
   sys.path.insert(0,str(Path(__file__).resolve().parents[2]/'midterm'))
   from stablecoin_risk.stress import Balance,Scenario,simulate as old
-  cfg=Config(settlement_days=0,budget=.04)
+  cfg=Config(settlement_days=0,budget=.04,repay_surplus=False,maturity_day=0,stop_on_negative_equity=False)
   for st in STRATEGIES[:-1]:
    share=.5 if st=='combined' else 1
    old_s,_=old(Balance('test','USDC',10,90,99),Scenario(.2,.6,10,0,.01,.01),st,
@@ -58,4 +58,37 @@ class ModelTests(unittest.TestCase):
    new,_=simulate(B,cfg,st)
    self.assertAlmostEqual(new['peak_backlog'],old_s['peak_unpaid_redemptions'])
    self.assertAlmostEqual(new['economic_cost'],old_s['total_economic_cost'])
+class FundingTests(unittest.TestCase):
+ def test_repayment_and_interest_conservation(self):
+  s,p=simulate(B,Config(redemption=.05,freeze_fraction=1,freeze_days=5,budget=.2,haircut=0),'credit_line')
+  self.assertGreater(s['principal_repaid'],0)
+  self.assertAlmostEqual(sum(r['credit_drawn'] for r in p)-s['principal_repaid'],p[-1]['principal'])
+  self.assertAlmostEqual(s['interest_cost']-s['interest_paid'],p[-1]['interest'])
+  self.assertEqual(p[-1]['collateral'],0)
+ def test_maturity_default_and_claims_preserved(self):
+  s,p=simulate(B,Config(redemption=.5,freeze_fraction=1,freeze_days=30,sale_cap=0,budget=.3,maturity_day=3),'credit_line')
+  self.assertEqual(s['default_reason'],'unpaid_maturity');self.assertEqual(s['default_day'],3)
+  self.assertGreater(s['debt'],0)
+  self.assertTrue(all(r['paid']==0 and r['credit_drawn']==0 and r['treasury_sold']==0 for r in p[3:]))
+ def test_one_rollover_only(self):
+  s,p=simulate(B,Config(redemption=.5,freeze_fraction=1,freeze_days=30,sale_cap=0,budget=.3,maturity_day=3,refinance_days=2,rate=0,refinance_rate=0),'credit_line')
+  self.assertTrue(s['refinanced']);self.assertEqual(s['default_day'],5)
+ def test_negative_equity_halts_next_day(self):
+  s,p=simulate(dict(cash=0,treasury=100,stablecoin_liabilities=100),Config(redemption=.2,haircut=.1,settlement_days=0),'no_intervention')
+  self.assertEqual(s['default_reason'],'negative_reserve_equity')
+  self.assertTrue(all(r['paid']==0 and r['treasury_sold']==0 for r in p[1:]))
+ def test_collateral_call(self):
+  s,p=simulate(B,Config(redemption=.9,budget=.8,freeze_fraction=1,freeze_days=30,sale_cap=0,collateral_step_day=3,collateral_after=5),'credit_line')
+  self.assertEqual(s['default_reason'],'collateral_shortfall')
+ def test_no_pledge_right_no_borrowing(self):
+  s,p=simulate(B,Config(redemption=.8,pledge_allowed=False),'credit_line')
+  self.assertEqual(sum(r['credit_drawn'] for r in p),0)
+ def test_positive_rate_rollover_and_new_rate(self):
+  cfg=Config(redemption=.2,freeze_fraction=1,freeze_days=5,sale_cap=0,budget=.3,maturity_day=7,refinance_days=5,repay_surplus=False)
+  s,p=simulate(B,cfg,'credit_line')
+  self.assertTrue(s['refinanced']);self.assertEqual(s['default_day'],12)
+  self.assertAlmostEqual(p[7]['interest_accrued'],p[6]['principal']*cfg.refinance_rate/365)
+ def test_unpaid_interest_prevents_rollover(self):
+  s,p=simulate(B,Config(redemption=.5,freeze_fraction=1,freeze_days=30,sale_cap=0,budget=.3,maturity_day=3,refinance_days=10),'credit_line')
+  self.assertFalse(s['refinanced']);self.assertEqual(s['default_reason'],'unpaid_maturity')
 if __name__=='__main__':unittest.main()

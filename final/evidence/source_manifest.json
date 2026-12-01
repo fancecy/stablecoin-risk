@@ -63,5 +63,23 @@
     "bytes": 238298,
     "expected_terms_present": true,
     "status": "retrieved"
+  },
+  {
+    "source_id": "circle_sec_2024",
+    "url": "https://www.sec.gov/Archives/edgar/data/1876042/000095012324007245/filename1.htm",
+    "displayed_publication": "2024-08-06 draft; subsequently made public",
+    "retrieved_utc": "2026-12-01T01:34:47.722279+00:00",
+    "status": "unavailable",
+    "error": "curl: (56) The requested URL returned error: 403\n"
+  },
+  {
+    "source_id": "fed_accessible",
+    "url": "https://www.federalreserve.gov/econres/notes/feds-notes/in-the-shadow-of-bank-run-lessons-from-the-silicon-valley-bank-failure-and-its-impact-on-stablecoins-accessible-20251217.htm",
+    "displayed_publication": "2025-12-17",
+    "retrieved_utc": "2026-12-01T01:34:49.694694+00:00",
+    "snapshot": "evidence/snapshots/fed_accessible.html",
+    "sha256": "6d722477f30055e677914813e680deffd243ed59e575a81875f887e7674f2db4",
+    "bytes": 89077,
+    "status": "retrieved"
   }
 ]

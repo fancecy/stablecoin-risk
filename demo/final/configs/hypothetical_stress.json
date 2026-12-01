@@ -19,7 +19,15 @@
     "payment_open_day": 1,
     "sale_open_day": 1,
     "horizon": 30,
-    "profile": "front_loaded"
+    "profile": "front_loaded",
+    "pledge_allowed": true,
+    "repay_surplus": true,
+    "maturity_day": 30,
+    "refinance_days": 0,
+    "refinance_rate": 0.12,
+    "collateral_step_day": 0,
+    "collateral_after": 1.3,
+    "stop_on_negative_equity": true
   },
   "axes": {
     "redemption": [
