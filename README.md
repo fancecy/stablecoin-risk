@@ -1,10 +1,8 @@
-> **Final delivery published 4 December 2026:** [Report, English PPT and bilingual notes](deliverables/final/README.md) · [Complete materials package](https://github.com/fancecy/stablecoin-risk/releases/tag/final-delivery-2026-12-04) · [Online demo](https://fancecy.github.io/stablecoin-risk/)
->
-> 当前主线为**脱锚后的压力测试和干预效果比较**，不再继续风险预测。早期训练说明保留作研究历史；当前结论以 `final/` 和正式报告为准。新版横向对比图已同步至网站和PPT。
-
 # Stablecoin Depegging Risk Prediction and Reserve Stress Testing
 
 **Final research: post-depeg stress testing and intervention comparisons**
+
+当前主线为脱锚后的压力测试和干预效果比较。项目代码、配置和结果见 [`final/`](final/)，历史证据与一致性检验见 [`final/history/`](final/history/)。早期预测实验保留作研究历史。
 
 ## Open the English demo online
 

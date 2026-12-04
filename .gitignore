@@ -22,3 +22,6 @@ midterm/rebuilt/
 node_modules/
 playwright-report/
 test-results/
+
+# Presentation deliverables stay local, outside the published project.
+/deliverables/final/
