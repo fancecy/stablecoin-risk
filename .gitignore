@@ -17,3 +17,8 @@ results/*
 
 # Rebuilt midterm artifacts remain local; bundled inputs are tracked.
 midterm/rebuilt/
+
+# Local browser and media tooling
+node_modules/
+playwright-report/
+test-results/

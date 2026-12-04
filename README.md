@@ -1,6 +1,10 @@
+> **Final delivery published 4 December 2026:** [Report, English PPT and bilingual notes](deliverables/final/README.md) · [Complete materials package](https://github.com/fancecy/stablecoin-risk/releases/tag/final-delivery-2026-12-04) · [Online demo](https://fancecy.github.io/stablecoin-risk/)
+>
+> 当前主线为**脱锚后的压力测试和干预效果比较**，不再继续风险预测。早期训练说明保留作研究历史；当前结论以 `final/` 和正式报告为准。新版横向对比图已同步至网站和PPT。
+
 # Stablecoin Depegging Risk Prediction and Reserve Stress Testing
 
-**Midterm Prototype: Historical Events and Intervention Analysis**
+**Final research: post-depeg stress testing and intervention comparisons**
 
 ## Open the English demo online
 
@@ -18,7 +22,7 @@ The `demo/` folder is automatically deployed to GitHub Pages when it changes on 
 
 GitHub's file viewer displays HTML source; it does not run the demo. Download the ZIP to use the interactive page. The `demo/` folder contains the same portable website, English report, source notes, figures and result tables.
 
-## What is included
+## Preserved midterm prototype
 
 - Six historical USDT/USDC event windows, with daily prices from the supplied Coin Metrics-labelled workbook.
 - A retrospective SVB-USDC reserve stress test, based on the checked February 2023 Circle reserve snapshot.
@@ -27,7 +31,7 @@ GitHub's file viewer displays HTML source; it does not run the demo. Download th
 - 300 selectable configurations / 1,200 intervention runs, plus 4,800 boundary runs.
 - CSV exports and reproducible Python calculations. Display amounts use USD billion; CSV monetary fields retain raw USD.
 
-This prototype implements the **reserve stress-testing stage** of the proposal. Prediction remains exploratory; a validated forecast-to-intervention pipeline and a separate reserve-rebalancing policy have not been established. The original prediction module below is retained.
+The list above describes the preserved midterm prototype. The final extension adds a fifth, post-event reserve-rebalancing strategy, common resource constraints, funding mechanisms and historical aggregate checks; see [final/README.md](final/README.md). Prediction is retained as research history and is not the final research objective.
 
 ## Reproduce the midterm results
 
@@ -197,4 +201,30 @@ PR-AUC 在本项目中明确采用 **Average Precision（AP，非插值）**，�
 | `run_manifest.json` | 输入文件哈希、日期边界、特征、配置、依赖版本 |
 | `models/*.joblib` | 训练后的预处理器、模型、特征顺序和阈值 |
 
-没有高风险日期时仍输出带表头的空文件。应先查看 `run_status.csv`，区分「模型没有报警」和「缺少有效阈值」。正式研究的结果表目前尚不存在；收到合格的真实 CSV 后按上述命令生成。
+没有高风险日期时仍输出带表头的空文件。应先查看 `run_status.csv`，区分「模型没有报警」和「缺少有效阈值」。以上是早期预测模块的使用说明；当前正式压力测试结果见 `final/results/`，历史一致性检验见 `final/history/results/`。
+
+## Local browser and media tools
+
+Node.js development dependencies are recorded in `package.json` and `package-lock.json`.
+Install them and the project-local Chromium binaries with:
+
+```sh
+npm ci
+npm run playwright:install
+```
+
+Run the bundled tools from the project root:
+
+```sh
+npm run playwright -- --version
+npm run ffmpeg -- -version
+npm run ffmpeg -- -i input.mp4 output.webm
+```
+
+Chromium is stored inside `node_modules`, rather than the system browser directory.
+The Playwright command wrapper sets `PLAYWRIGHT_BROWSERS_PATH=0`. When using the
+Playwright JavaScript API directly, set the same environment variable before
+launching your script. FFmpeg is provided by `ffmpeg-static`; no system-wide
+FFmpeg installation is required. Dependencies and browser binaries are excluded
+from Git. Other computers should install their own platform-specific binaries
+using the commands above.

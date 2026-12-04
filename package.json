@@ -1,0 +1,15 @@
+{
+  "name": "stablecoin-risk",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local browser and media tools for the stablecoin research demo",
+  "scripts": {
+    "playwright": "node scripts/playwright.cjs",
+    "playwright:install": "node scripts/playwright.cjs install chromium",
+    "ffmpeg": "node scripts/ffmpeg.cjs"
+  },
+  "devDependencies": {
+    "ffmpeg-static": "^5.3.0",
+    "playwright": "^1.65.1"
+  }
+}
